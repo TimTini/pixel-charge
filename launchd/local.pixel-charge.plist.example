@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>__HOME__</string>
+		<key>PATH</key>
+		<string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+	</dict>
+	<key>ExitTimeOut</key>
+	<integer>15</integer>
+	<key>GroupName</key>
+	<string>staff</string>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>local.pixel-charge</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/python3</string>
+		<string>-B</string>
+		<string>__PROJECT__/charge.py</string>
+		<string>--port</string>
+		<string>__PORT__</string>
+		<string>--serial</string>
+		<string>__PIXEL_SERIAL__</string>
+		<string>--adb</string>
+		<string>__ADB__</string>
+		<string>--adb-wifi</string>
+		<string>--wifi-state</string>
+		<string>__PROJECT__/work/adb-wifi.json</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>__PROJECT__/work/logs/service.stderr.log</string>
+	<key>StandardOutPath</key>
+	<string>__PROJECT__/work/logs/service.stdout.log</string>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>Umask</key>
+	<integer>63</integer>
+	<key>UserName</key>
+	<string>__USER__</string>
+	<key>WorkingDirectory</key>
+	<string>__PROJECT__</string>
+</dict>
+</plist>

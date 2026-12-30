@@ -1,0 +1,7 @@
+/work/
+/backup/
+/firmware/.pio/
+/launchd/local.pixel-charge.plist
+__pycache__/
+*.pyc
+.env
